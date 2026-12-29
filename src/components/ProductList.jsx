@@ -31,7 +31,7 @@ function ProductList() {
 
   return (
     <section id="products">
-      <h2>Our Products</h2>
+      <h2>Our Product Catalog</h2>
 
       <div className="products-list">
         {products.map((product) => (
