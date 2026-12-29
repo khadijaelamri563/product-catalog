@@ -1,7 +1,11 @@
+
+import "./Header.css";
+
 function Header() {
   return (
-    <header>
+    <header className="header">
       <h1>Product Catalog</h1>
+
       <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#products">Products</a>
