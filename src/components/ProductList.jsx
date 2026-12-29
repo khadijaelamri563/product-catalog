@@ -1,3 +1,4 @@
+
 import ProductCard from "./ProductCard";
 
 function ProductList() {
@@ -10,8 +11,8 @@ function ProductList() {
     },
     {
       id: 2,
-      name: "Phone",
-      description: "Smartphone moderne",
+      name: "Smartphone",
+      description: "Telephone moderne",
       price: 3000,
     },
     {
@@ -19,6 +20,12 @@ function ProductList() {
       name: "Headphones",
       description: "Casque audio",
       price: 500,
+    },
+    {
+      id: 4,
+      name: "Keyboard",
+      description: "Clavier sans fil",
+      price: 250,
     },
   ];
 
