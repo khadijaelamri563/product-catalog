@@ -2,7 +2,7 @@ function Header() {
   return (
     <header>
       <h1>Product Catalog</h1>
-      <nav>
+      <nav aria-label="Main navigation">
         <a href="#home">Home</a>
         <a href="#products">Products</a>
         <a href="#contact">Contact</a>
