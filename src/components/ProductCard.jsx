@@ -1,3 +1,4 @@
+
 function ProductCard({ product }) {
   return (
     <article className="product-card">
@@ -5,6 +6,7 @@ function ProductCard({ product }) {
       <p>{product.description}</p>
       <strong>{product.price} DH</strong>
       <button type="button">View details</button>
+      <p>Product available in our catalog.</p>
     </article>
   );
 }
